@@ -94,3 +94,16 @@ Converted Value = (Input Value × Source Unit Factor) / Target Unit Factor
 | 1 | t | kg | 1000 kg |
 | 1000 | mg | g | 1 g |
 
+## Project Details
+
+**Project Name:** Weight Converter  
+**Project Prototype Developed By:**
+
+| S. No. | Roll Number | Student Name |
+|---|---|---|
+| 1 | 2025DAMBT10502 | D. Bhavya |
+| 2 | 2025DAMBT10569 | Sk. Asif Ali |
+| 3 | 2025DAMBT10570 | Sk. Charisma |
+| 4 | 2025DAMBTT10571 | SK. Gousul Haniya |
+| 5 | 2025DAMBT10572 | SK. Halima Sadhiya |
+| 6 | 2025DAMBT10573 | B. Lisa Wesley |
