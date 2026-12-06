@@ -59,6 +59,9 @@ This application does not require a database because it does not store user info
 5. Right-click inside the HTML editor and select Open with Live Server.
 6. The Weight Converter website will open in your browser.
 
+## Project Structure
+
+```text
 Weight-Converter/
 │
 ├── README.md
@@ -71,6 +74,7 @@ Weight-Converter/
 ├── validation.png
 ├── Weight_Converter_Project_Report.pdf
 └── Weight_Converter_Project_Presentation.pptx
+```
 
 ## Conversion Formula
 
