@@ -27,6 +27,11 @@ Massly is a web-based weight conversion application developed using HTML, CSS, a
 ### Input Validation
 ![Input Validation](validation.png)
 
+## Project Documentation
+
+- [Project Report](Weight_Converter_Project_Report.pdf)
+- [Project Presentation](Weight_Converter_Project_Presentation.pptx)
+
 ## Technologies Used
 
 - HTML5 – Structure of the website.
@@ -54,20 +59,18 @@ This application does not require a database because it does not store user info
 5. Right-click inside the HTML editor and select Open with Live Server.
 6. The Weight Converter website will open in your browser.
 
-## Project Structure
-
-```text
-weight-converter/
+Weight-Converter/
 │
-├── index.html
 ├── README.md
-│
-├── css/
-│   └── style.css
-│
-└── js/
-    └── script.js
-```
+├── index.html
+├── style.css
+├── script.js
+├── homepage.png
+├── conversion.png
+├── swap.png
+├── validation.png
+├── Weight_Converter_Project_Report.pdf
+└── Weight_Converter_Project_Presentation.pptx
 
 ## Conversion Formula
 
