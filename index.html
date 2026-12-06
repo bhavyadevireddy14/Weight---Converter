@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#101827" />
+  <meta name="description" content="A clean, fast and accurate mass unit converter." />
+  <title>Massly — Weight Converter</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="shell">
+    <header>
+      <a class="brand" href="#top" aria-label="Massly home"><span class="brand-mark">↗</span><span class="brand-name">mass<span>ly.</span></span></a>
+      <div class="header-note">Simple conversions. Clear answers.</div>
+    </header>
+    <main id="top">
+      <section class="hero">
+        <div class="eyebrow"><i></i> Precision made simple</div>
+        <h1>Every unit.<br><span style="color:var(--accent)">One simple</span> answer.</h1>
+        <p>Convert mass measurements in seconds. Choose your units, enter a value, and let the numbers do the work.</p>
+      </section>
+      <section class="workspace" aria-label="Weight converter">
+        <div class="card converter">
+          <div class="card-top"><div class="card-title">Convert your measurement</div><div class="secure"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg> Runs in your browser</div></div>
+          <form id="converter-form" novalidate>
+            <label class="field-label" for="value">Enter value <small>Non-negative number</small></label>
+            <div class="value-wrap"><input id="value" name="value" type="text" inputmode="decimal" autocomplete="off" placeholder="e.g. 2.5" aria-describedby="feedback" /><span class="input-suffix">VALUE</span></div>
+            <div class="unit-row">
+              <div class="select-wrap"><label class="field-label" for="from">From</label><select id="from" name="from" aria-label="From unit"></select></div>
+              <button class="swap" id="swap" type="button" aria-label="Swap units" title="Swap units"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h14l-4-4M17 17H3l4 4"/></svg></button>
+              <div class="select-wrap"><label class="field-label" for="to">To</label><select id="to" name="to" aria-label="To unit"></select></div>
+            </div>
+            <div class="actions"><button class="primary" type="submit">Convert now <span aria-hidden="true">↗</span></button><button class="secondary" type="reset">Reset</button></div>
+            <div class="feedback" id="feedback" role="alert" aria-live="polite"></div>
+          </form>
+        </div>
+        <aside class="card result-card" aria-live="polite">
+          <div class="result-head"><span>Your result</span><span class="live-dot">Ready when you are</span></div>
+          <div class="result-placeholder" id="placeholder"><div class="result-icon"><svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 7h14M7 7l-3 9h6L7 7Zm10 0-3 9h6l-3-9Z"/></svg></div><strong>Your answer will appear here</strong><p>Enter a value and select the units you want to convert.</p></div>
+          <div class="result-content hidden" id="result-content">
+            <div class="result-caption" id="result-caption">Converted value</div><div class="answer" id="answer">—</div><div class="answer-unit" id="answer-unit"></div>
+            <div class="result-actions"><button class="small-btn" id="copy" type="button">▢ Copy result</button><button class="small-btn" id="copy-formula" type="button">Copy formula</button></div>
+            <div class="formula"><div class="formula-label">How it was calculated</div><div class="formula-text" id="formula"></div></div>
+          </div>
+        </aside>
+      </section>
+      <section class="quick-section">
+        <div class="section-head"><h2>Quick conversions</h2><p>Tap an example to try it instantly</p></div>
+        <div class="quick-grid">
+          <button class="quick" data-value="2.5" data-from="kg" data-to="g"><strong>2.5 kg → g</strong><span>Everyday measurement</span></button>
+          <button class="quick" data-value="500" data-from="g" data-to="kg"><strong>500 g → kg</strong><span>Kitchen favourite</span></button>
+          <button class="quick" data-value="10" data-from="lb" data-to="kg"><strong>10 lb → kg</strong><span>Pounds to kilograms</span></button>
+          <button class="quick" data-value="1" data-from="st" data-to="lb"><strong>1 st → lb</strong><span>Stone to pounds</span></button>
+        </div>
+      </section>
+      <section class="bottom-grid">
+        <div class="card info-card"><h3>Supported units</h3><div class="unit-list"><div class="unit-item"><span>Milligram</span><span>mg</span></div><div class="unit-item"><span>Gram</span><span>g</span></div><div class="unit-item"><span>Kilogram</span><span>kg</span></div><div class="unit-item"><span>Metric tonne</span><span>t</span></div><div class="unit-item"><span>Avoirdupois ounce</span><span>oz</span></div><div class="unit-item"><span>Avoirdupois pound</span><span>lb</span></div><div class="unit-item"><span>Stone</span><span>st</span></div></div></div>
+        <div class="card info-card"><h3>One formula. Every conversion.</h3><div class="formula-large">V × Fs ÷ Ft</div><p>We convert through kilograms as a common reference. This keeps the calculation consistent across every supported unit pair.</p><p class="footnote">V = entered value · Fs = source unit's kg factor · Ft = target unit's kg factor</p></div>
+      </section>
+    </main>
+    <footer><span>© 2026 Massly · Weight Converter</span><span>Fast, private and calculated locally in your browser.</span></footer>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite">Copied to clipboard</div>
+    <script src="js/script.js" defer></script>
+</body>
+</html>
