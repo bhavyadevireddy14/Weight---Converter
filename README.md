@@ -13,7 +13,19 @@ Massly is a web-based weight conversion application developed using HTML, CSS, a
 - Reset functionality.
 - Responsive user interface.
 
+## Screenshots
 
+### Home Page
+![Home Page](homepage.png)
+
+### Weight Conversion
+![Weight Conversion](conversion.png)
+
+### Unit Swapping
+![Unit Swapping](swap.png)
+
+### Input Validation
+![Input Validation](validation.png)
 
 ## Technologies Used
 
